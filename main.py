@@ -59,9 +59,6 @@ def print_info(song_index):
     print("Duration (ms):", duration_ms[song_index])
 
 
-print_info(6236)
-
-
 def similar_song(song_index):
     x = 0
 
@@ -181,8 +178,9 @@ def similar_song(song_index):
         # print(element)
 
 
+print_info(0)
 start_time = time.time()
-similar_song(6236)
+# similar_song(0)
 end_time = time.time()
 elapsed_time = end_time - start_time
 print("Scanned all arrays in:", elapsed_time, "seconds")
